@@ -70,4 +70,5 @@ The app opens in the browser at `http://localhost:8501`. Upload a photo of one o
 
 ## Team
 
-[Names]
+Anna Dontchev, Jessika Rosén Dahlgren, Dargys Pérez, Ida Sjögren, Frida Arvidsson
+
