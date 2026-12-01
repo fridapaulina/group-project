@@ -68,6 +68,10 @@ streamlit run app.py
 
 The app opens in the browser at `http://localhost:8501`. Upload a photo of one of the nine items, or take one with the camera.
 
+## Known limitations
+
+The model performs well on photos from the original dataset, but much worse on photos from other settings. On our own photos the first suggestion was right 36% of the time, and on four product photos from a grocery website it was wrong every time, often with close to 100% confidence. The model has partly learned the backgrounds and lighting of the training photos (domain shift), and its confidence is not a reliable sign of whether it is right (overconfidence). Section 7 of the notebook analyses this.
+
 ## Team
 
 Anna Dontchev, Jessika Rosén Dahlgren, Dargys Pérez, Ida Sjögren, Frida Arvidsson
